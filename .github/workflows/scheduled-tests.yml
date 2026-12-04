@@ -60,7 +60,7 @@ jobs:
       - name: Split tests into shards
         id: shard
         run: |
-          M=$(python .github/scripts/shard.py "${{ steps.mode.outputs.mode }}" "$SHARDS")
+          M=$(python .github/shard.py "${{ steps.mode.outputs.mode }}" "$SHARDS")
           echo "matrix=$M" >> "$GITHUB_OUTPUT"
 
   test:
